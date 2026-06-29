@@ -139,7 +139,7 @@ vim.api.nvim_create_autocmd({ 'BufNewFile', 'BufReadPost' }, {
             file:close()
 
             -- Replace placeholders
-            content = content:gsub('%%ID%%', 'jupiter21'):gsub('%%LANG%%', 'C++17')
+            content = content:gsub('%%ID%%', 'nerdyl'):gsub('%%LANG%%', 'C++17')
 
             vim.api.nvim_buf_set_lines(buf, 0, -1, false, vim.split(content, '\n'))
         end
